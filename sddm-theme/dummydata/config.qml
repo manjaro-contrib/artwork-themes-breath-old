@@ -3,5 +3,5 @@ QtObject
 {
     property string type: "color"
     property color color: "#1abc9c" // Maia green
-    property string background: "components/artwork/background.png"
+    property string background: ""
 }

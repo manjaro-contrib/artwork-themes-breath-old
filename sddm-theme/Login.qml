@@ -8,6 +8,8 @@ import org.kde.plasma.components 2.0 as PlasmaComponents
 
 SessionManagementScreen {
 
+    property Item mainPasswordBox: passwordBox
+
     property bool showUsernamePrompt: !showUserList
 
     property string lastUserName
@@ -47,6 +49,8 @@ SessionManagementScreen {
         visible: showUsernamePrompt
         focus: showUsernamePrompt && !lastUserName //if there's a username prompt it gets focus first, otherwise password does
         placeholderText: i18nd("plasma_lookandfeel_org.kde.lookandfeel", "Username")
+
+        onAccepted: passwordBox.forceActiveFocus()
     }
 
     PlasmaComponents.TextField {

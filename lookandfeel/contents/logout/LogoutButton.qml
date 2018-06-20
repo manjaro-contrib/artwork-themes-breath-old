@@ -23,6 +23,7 @@ import QtQuick.Layouts 1.2
 import org.kde.plasma.core 2.0 as PlasmaCore
 
 import "../components"
+import "timer.js" as AutoTriggerTimer
 
 ActionButton {
     property var action
@@ -37,5 +38,5 @@ ActionButton {
             easing.type: Easing.InOutQuad
         }
     }
-    Keys.onPressed: countDownTimer.running = false
+    Keys.onPressed: AutoTriggerTimer.cancelAutoTrigger();
 }
