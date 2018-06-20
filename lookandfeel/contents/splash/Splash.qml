@@ -19,9 +19,10 @@
 
 import QtQuick 2.5
 
-Rectangle {
+Image {
     id: root
-    color: "black"
+    source: "../components/artwork/background.png"
+    fillMode: Image.PreserveAspectCrop
 
     property int stage
 
